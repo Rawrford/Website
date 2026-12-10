@@ -1,36 +1,36 @@
 {
- "total": 289468479,
- "live": 196483479,
+ "total": 289508223,
+ "live": 196523223,
  "carried": 70767000,
  "manual": 22218000,
  "tracked": 78,
  "carried_forward": 2,
  "ids_seen": 80,
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "last_known": {
   "-TTyyY3VWh8": {
-   "views": 586307,
-   "asof": "2026-12-08"
+   "views": 586337,
+   "asof": "2026-12-10"
   },
   "0yz5F9WtmsI": {
-   "views": 540386,
-   "asof": "2026-12-08"
+   "views": 540604,
+   "asof": "2026-12-10"
   },
   "1QNsdr-Qx_I": {
-   "views": 3886841,
-   "asof": "2026-12-08"
+   "views": 3890652,
+   "asof": "2026-12-10"
   },
   "29SyCndnMZs": {
-   "views": 39130,
-   "asof": "2026-12-08"
+   "views": 39198,
+   "asof": "2026-12-10"
   },
   "2YHa1vhnmK0": {
-   "views": 299395,
-   "asof": "2026-12-08"
+   "views": 299496,
+   "asof": "2026-12-10"
   },
   "4sexN3yE8xg": {
-   "views": 8875,
-   "asof": "2026-12-08"
+   "views": 8879,
+   "asof": "2026-12-10"
   },
   "6K4eUO53-UE": {
    "views": 26195000,
@@ -38,184 +38,184 @@
    "note": "estimated from views.json history; +/- ~90k"
   },
   "6wNqpZdHE_s": {
-   "views": 66839,
-   "asof": "2026-12-08"
+   "views": 66857,
+   "asof": "2026-12-10"
   },
   "86OEy67x70w": {
    "views": 914,
-   "asof": "2026-12-08"
+   "asof": "2026-12-10"
   },
   "96ogPwN9ykM": {
-   "views": 155101,
-   "asof": "2026-12-08"
+   "views": 155248,
+   "asof": "2026-12-10"
   },
   "981SivztzOc": {
-   "views": 101111,
-   "asof": "2026-12-08"
+   "views": 101201,
+   "asof": "2026-12-10"
   },
   "9Ep-_CjSsIM": {
    "views": 16048,
-   "asof": "2026-12-08"
+   "asof": "2026-12-10"
   },
   "A4BUbpKdenc": {
-   "views": 156988,
-   "asof": "2026-12-08"
+   "views": 156998,
+   "asof": "2026-12-10"
   },
   "A7MSwdXj86k": {
-   "views": 353419,
-   "asof": "2026-12-08"
+   "views": 353472,
+   "asof": "2026-12-10"
   },
   "B-jjnydci50": {
-   "views": 124704,
-   "asof": "2026-12-08"
+   "views": 124706,
+   "asof": "2026-12-10"
   },
   "BE-HvM6hM_w": {
-   "views": 67468,
-   "asof": "2026-12-08"
+   "views": 67492,
+   "asof": "2026-12-10"
   },
   "C0FnJDhY9-0": {
-   "views": 2973158,
-   "asof": "2026-12-08"
+   "views": 2973363,
+   "asof": "2026-12-10"
   },
   "CToxp125mhc": {
-   "views": 40051,
-   "asof": "2026-12-08"
+   "views": 40202,
+   "asof": "2026-12-10"
   },
   "D21tSBFuniA": {
-   "views": 2460,
-   "asof": "2026-12-08"
+   "views": 2462,
+   "asof": "2026-12-10"
   },
   "DLcQSp_CIIc": {
-   "views": 12676,
-   "asof": "2026-12-08"
+   "views": 12680,
+   "asof": "2026-12-10"
   },
   "Dsv9EAuW5H8": {
-   "views": 17740656,
-   "asof": "2026-12-08"
+   "views": 17747589,
+   "asof": "2026-12-10"
   },
   "E3dDr_QtBuo": {
-   "views": 46605,
-   "asof": "2026-12-08"
+   "views": 46688,
+   "asof": "2026-12-10"
   },
   "E7qZOIYGIKM": {
    "views": 9566,
-   "asof": "2026-12-08"
+   "asof": "2026-12-10"
   },
   "EWBzIV-DzYg": {
    "views": 1485863,
-   "asof": "2026-12-08"
+   "asof": "2026-12-10"
   },
   "FB6oCmrIj-Y": {
-   "views": 398678,
-   "asof": "2026-12-08"
+   "views": 398896,
+   "asof": "2026-12-10"
   },
   "GBOZIRK1ujw": {
-   "views": 161345,
-   "asof": "2026-12-08"
+   "views": 161444,
+   "asof": "2026-12-10"
   },
   "GphgJjaKKhw": {
-   "views": 307931,
-   "asof": "2026-12-08"
+   "views": 308513,
+   "asof": "2026-12-10"
   },
   "H3KnMyojEQU": {
-   "views": 32182057,
-   "asof": "2026-12-08"
+   "views": 32184325,
+   "asof": "2026-12-10"
   },
   "IWWkbfUDa24": {
-   "views": 631,
-   "asof": "2026-12-08"
+   "views": 632,
+   "asof": "2026-12-10"
   },
   "IpxN0rur-qQ": {
    "views": 73563,
    "asof": "2026-12-08"
   },
   "Is2NHa7awWY": {
-   "views": 73211,
-   "asof": "2026-12-08"
+   "views": 73257,
+   "asof": "2026-12-10"
   },
   "Izz0Dh12070": {
-   "views": 7657,
-   "asof": "2026-12-08"
+   "views": 7661,
+   "asof": "2026-12-10"
   },
   "JGnHMPvdK7c": {
-   "views": 3599150,
-   "asof": "2026-12-08"
+   "views": 3607528,
+   "asof": "2026-12-10"
   },
   "L2O33z_5LfY": {
-   "views": 14796,
-   "asof": "2026-12-08"
+   "views": 14816,
+   "asof": "2026-12-10"
   },
   "MLehRytu9Zo": {
    "views": 35578,
-   "asof": "2026-12-08"
+   "asof": "2026-12-10"
   },
   "MLlSSJ0z7xM": {
-   "views": 76794276,
-   "asof": "2026-12-08"
+   "views": 76806274,
+   "asof": "2026-12-10"
   },
   "OSaP6bJoU44": {
-   "views": 933265,
-   "asof": "2026-12-08"
+   "views": 933363,
+   "asof": "2026-12-10"
   },
   "QDLlQ5IL2Bk": {
-   "views": 173001,
-   "asof": "2026-12-08"
+   "views": 173006,
+   "asof": "2026-12-10"
   },
   "QFxDF30qf_4": {
-   "views": 32309,
-   "asof": "2026-12-08"
+   "views": 32311,
+   "asof": "2026-12-10"
   },
   "RReaifSwpHQ": {
    "views": 657,
-   "asof": "2026-12-08"
+   "asof": "2026-12-10"
   },
   "RXeOiIDNNek": {
-   "views": 12651486,
-   "asof": "2026-12-08"
+   "views": 12651910,
+   "asof": "2026-12-10"
   },
   "Rk4VyQxDq5s": {
-   "views": 72888,
-   "asof": "2026-12-08"
+   "views": 73019,
+   "asof": "2026-12-10"
   },
   "SPC_yCe1cUw": {
-   "views": 7435,
-   "asof": "2026-12-08"
+   "views": 7443,
+   "asof": "2026-12-10"
   },
   "TQQmSPSZKvY": {
-   "views": 1686,
-   "asof": "2026-12-08"
+   "views": 1691,
+   "asof": "2026-12-10"
   },
   "TmKicEhzxm4": {
-   "views": 6258,
-   "asof": "2026-12-08"
+   "views": 6260,
+   "asof": "2026-12-10"
   },
   "UaeWJK_vv-Y": {
-   "views": 125291,
-   "asof": "2026-12-08"
+   "views": 125346,
+   "asof": "2026-12-10"
   },
   "Um-Y8jOM_dI": {
-   "views": 3732,
-   "asof": "2026-12-08"
+   "views": 3734,
+   "asof": "2026-12-10"
   },
   "W-HhMUe9hOg": {
-   "views": 52487,
-   "asof": "2026-12-08"
+   "views": 52496,
+   "asof": "2026-12-10"
   },
   "WeP9VUf1OoE": {
-   "views": 174312,
-   "asof": "2026-12-08"
+   "views": 174357,
+   "asof": "2026-12-10"
   },
   "XM3I8T0p0d4": {
-   "views": 83983,
-   "asof": "2026-12-08"
+   "views": 83988,
+   "asof": "2026-12-10"
   },
   "ZK3JhU73W18": {
-   "views": 134636,
-   "asof": "2026-12-08"
+   "views": 134709,
+   "asof": "2026-12-10"
   },
   "ZTPw6Cz7gXY": {
    "views": 1072,
-   "asof": "2026-12-08"
+   "asof": "2026-12-10"
   },
   "_-AS5DtDeqs": {
    "views": 44572000,
@@ -224,111 +224,111 @@
   },
   "_T3PSsW1_PE": {
    "views": 909,
-   "asof": "2026-12-08"
+   "asof": "2026-12-10"
   },
   "b6Mxcv1pyBU": {
-   "views": 107873,
-   "asof": "2026-12-08"
+   "views": 107895,
+   "asof": "2026-12-10"
   },
   "bOC3DisEOfg": {
-   "views": 1258371,
-   "asof": "2026-12-08"
+   "views": 1258519,
+   "asof": "2026-12-10"
   },
   "dB6pOolO7io": {
-   "views": 170056,
-   "asof": "2026-12-08"
+   "views": 170537,
+   "asof": "2026-12-10"
   },
   "dtNlpZI86Dk": {
    "views": 20535,
-   "asof": "2026-12-08"
+   "asof": "2026-12-10"
   },
   "eiQgljOrkWU": {
-   "views": 212495,
-   "asof": "2026-12-08"
+   "views": 212659,
+   "asof": "2026-12-10"
   },
   "enPbh_A5F7E": {
-   "views": 20956,
-   "asof": "2026-12-08"
+   "views": 20960,
+   "asof": "2026-12-10"
   },
   "f1J38FlDKxo": {
-   "views": 8416808,
-   "asof": "2026-12-08"
+   "views": 8417293,
+   "asof": "2026-12-10"
   },
   "fPdTH7nxjm0": {
-   "views": 2378,
-   "asof": "2026-12-08"
+   "views": 2380,
+   "asof": "2026-12-10"
   },
   "fzOb5be2Pyk": {
-   "views": 499,
-   "asof": "2026-12-08"
+   "views": 500,
+   "asof": "2026-12-10"
   },
   "hDmY5rfaJFk": {
    "views": 4473,
-   "asof": "2026-12-08"
+   "asof": "2026-12-10"
   },
   "jzmNh8lbSp8": {
-   "views": 156223,
-   "asof": "2026-12-08"
+   "views": 156263,
+   "asof": "2026-12-10"
   },
   "kJS78p_oLtE": {
    "views": 484,
-   "asof": "2026-12-08"
+   "asof": "2026-12-10"
   },
   "kvBK09W-m7A": {
    "views": 3916,
-   "asof": "2026-12-08"
+   "asof": "2026-12-10"
   },
   "m8uUUUsMD3Y": {
-   "views": 338949,
-   "asof": "2026-12-08"
+   "views": 339354,
+   "asof": "2026-12-10"
   },
   "mAzyLvC9Yts": {
    "views": 1275,
-   "asof": "2026-12-08"
+   "asof": "2026-12-10"
   },
   "n-dqdVMwoas": {
-   "views": 72947,
-   "asof": "2026-12-08"
+   "views": 72950,
+   "asof": "2026-12-10"
   },
   "n5CoJk65a7Y": {
    "views": 680,
-   "asof": "2026-12-08"
+   "asof": "2026-12-10"
   },
   "p7TjXroM4ak": {
    "views": 24805,
-   "asof": "2026-12-08"
+   "asof": "2026-12-10"
   },
   "pKwRNdDtai0": {
-   "views": 84758,
-   "asof": "2026-12-08"
+   "views": 85103,
+   "asof": "2026-12-10"
   },
   "qLY04q3L4hA": {
-   "views": 45719,
-   "asof": "2026-12-08"
+   "views": 45736,
+   "asof": "2026-12-10"
   },
   "rRm3Vnb7UPY": {
-   "views": 52679,
-   "asof": "2026-12-08"
+   "views": 52686,
+   "asof": "2026-12-10"
   },
   "sKltfHvsDQM": {
-   "views": 71790,
-   "asof": "2026-12-08"
+   "views": 71812,
+   "asof": "2026-12-10"
   },
   "syML5KT-HzI": {
-   "views": 44039,
-   "asof": "2026-12-08"
+   "views": 44065,
+   "asof": "2026-12-10"
   },
   "t8Ej9aeW388": {
-   "views": 10263,
-   "asof": "2026-12-08"
+   "views": 10273,
+   "asof": "2026-12-10"
   },
   "uarNiSl_uh4": {
-   "views": 28505960,
-   "asof": "2026-12-08"
+   "views": 28506978,
+   "asof": "2026-12-10"
   },
   "yfnh8SuMbNw": {
-   "views": 35707,
-   "asof": "2026-12-08"
+   "views": 35820,
+   "asof": "2026-12-10"
   }
  }
 }
